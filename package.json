@@ -1,0 +1,13 @@
+{
+  "name": "nexus-admin-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full Stack Admin Dashboard Application (React + Tailwind + Chart.js + Express + MongoDB)",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix myapp",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix myapp",
+    "seed": "npm run seed --prefix backend",
+    "build:frontend": "npm run build --prefix myapp"
+  }
+}
